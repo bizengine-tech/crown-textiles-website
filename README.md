@@ -61,6 +61,17 @@ pnpm build
 pnpm start
 ```
 
+## Deploy to Vercel
+
+1. Push this repository to GitHub.
+2. Import the repository in Vercel.
+3. Vercel will detect Next.js and use `pnpm build`.
+4. Deploy with the default framework settings.
+
+No environment variables are required for the included local catalogue and CMS configuration.
+
+Do not commit GitHub tokens or other credentials. Revoke any token that may have been exposed and create a new credential if repository access is needed.
+
 ## Project Structure
 
 ```text
